@@ -9,6 +9,14 @@ jwt:
   secret: ${JWT_SECRET}
   expiration: ${JWT_EXPIRATION:PT1H}
 
+internal:
+  token: ${INTERNAL_TOKEN:}
+
+data-api:
+  url: ${DATA_API_URL:http://data-api:8081}
+  connect-timeout: ${DATA_API_CONNECT_TIMEOUT:2s}
+  read-timeout: ${DATA_API_READ_TIMEOUT:5s}
+
 spring:
   application:
     name: auth-api

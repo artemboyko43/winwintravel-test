@@ -20,6 +20,7 @@ class JwtSecretStartupTest {
                         "POSTGRES_USER=" + PostgresContainer.INSTANCE.getUsername(),
                         "POSTGRES_PASSWORD=" + PostgresContainer.INSTANCE.getPassword(),
                         "JWT_SECRET=short",
+                        "INTERNAL_TOKEN=" + PostgresContainer.INTERNAL_TOKEN,
                         "spring.main.banner-mode=off")
                 .run())
                 .rootCause()

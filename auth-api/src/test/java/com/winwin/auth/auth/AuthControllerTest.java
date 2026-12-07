@@ -183,7 +183,9 @@ class AuthControllerTest {
                         .content("""
                                 {"text":"hello"}
                                 """))
-                .andExpect(status().isNotFound());
+                .andExpect(status().isBadGateway())
+                .andExpect(jsonPath("$.error").value("transform failed"))
+                .andExpect(jsonPath("$.status").value(502));
     }
 
     @Test
