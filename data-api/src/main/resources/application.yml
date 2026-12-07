@@ -1,5 +1,12 @@
 server:
   port: 8081
+  error:
+    include-stacktrace: never
+    include-message: never
+    include-binding-errors: never
+
+internal:
+  token: ${INTERNAL_TOKEN:}
 
 spring:
   application:
